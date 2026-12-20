@@ -68,7 +68,7 @@
         "state": "uploaded",
         "size": 1474,
         "digest": "sha256:26efde5ff7bd8464709c605835305e28c741f8a445d9997187b2768466cd5ced",
-        "download_count": 17,
+        "download_count": 19,
         "created_at": "2026-11-20T15:55:33Z",
         "updated_at": "2026-11-20T15:55:33Z",
         "browser_download_url": "https://github.com/Rodert/wechat-linux-versions/releases/download/v4.1.13.29/WeChatLinux-4.1.13.29.sha256"
@@ -615,7 +615,7 @@
         "state": "uploaded",
         "size": 231861976,
         "digest": "sha256:a0db8caeee8d1e6cfe0aa5ce58710270f8d74a90ff4920f53a3fc22aa0956fe9",
-        "download_count": 104,
+        "download_count": 123,
         "created_at": "2026-10-12T16:31:13Z",
         "updated_at": "2026-10-12T16:31:22Z",
         "browser_download_url": "https://github.com/Rodert/wechat-linux-versions/releases/download/v4.1.13.26/WeChatLinux_x86_64.deb"
